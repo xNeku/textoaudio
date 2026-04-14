@@ -1,0 +1,45 @@
+1. ¿Cuáles son los objetivos del proceso de pruebas?  
+Ejecutar el software con la intención de descubrir fallos para mejorar la calidad del software 
+(Que cumpla los requisitos dentro de unos límites de tiempo y coste) 
+2. Define lo que es un caso de prueba y pon un ejemplo  
+Un conjunto de entradas, condiciones de ejecución y resultados esperados para un objetivo 
+particular.
+3. ¿Qué productos se obtienen como resultado del proceso de pruebas? 7 
+Diferentes errores en el código del programa que se dan en situaciones concretas.  
+4. ¿Cómo se utiliza el concepto de cobertura a efectos de probar software? Poner un ejemplo  
+Como no es factible ejercitar el software de todas las formas posibles se deberá de diseñar un 
+conjunto razonable de casos con un criterio de prueba. Esto puede dar cobertura de 
+sentencias, de decisiones, de condiciones y de múltiple condición. 
+
+5. ¿Existe equivalencia entre la cobertura de sentencias y de decisiones? Si es así, explicar el 
+motivo. Si no, poner un ejemplo que demuestre que no son equivalentes.  
+Si, pues la cobertura de sentencias dará resultados dependiendo de si se llega a ejecutar una 
+sentencia o no. En la cobertura de decisiones dará lo resultados dependiendo del valor 
+booleano que tome una diferente decisión, dependiendo de este valor se ejecutara o no la 
+sentencia siguiente. 
+6. ¿Qué es una técnica de prueba? ¿para qué utilizamos técnicas de prueba?  
+Es un procedimiento por el que se decide qué casos de prueba se deben ejecutar sobre el 
+software. Lo usamos para cumplir los límites de tiempo y coste y maximizar la probabilidad de 
+encontrar fallos. 
+7. ¿Qué diferencias hay entre las pruebas unitarias, de integración y de sistema?  -Pruebas unitarias: Para probar los diferentes métodos del software. -Pruebas de integración: Para probar a la vez dos o más métodos o unidades del software. -Pruebas del sistema: Probar todo el sistema software completo e integrado. 
+8. ¿Qué es el modelo en V?  
+Es un modelo usado para regular el proceso de desarrollo del software para minimizar los 
+riesgo del proyecto y mejorar y garantizar la calidad de este. En él se representa de forma 
+grafica el ciclo de vid< del desarrollo de un sistema. 
+V es verificación y validación, el lado izquierdo y derecha de la V es, respectivamente: 
+
+9. ¿En qué momento se diseñan y ejecutan las pruebas de aceptación?  
+Al final, tras haber llevado a cabo la ejecución de todas las pruebas. 
+10. En un proyecto de desarrollo de software ¿se ejecutarán antes las pruebas de 
+componentes o las pruebas de integración? ¿por qué? ¿pueden diseñarse las pruebas de 
+integración antes que las de componentes?  
+Es conveniente realizar antes las pruebas de componente (Unitarias) antes de las de 
+integración para poder descubrir fallos en los diferentes métodos antes de ejecutar varios a la 
+vez. Aunque si puede hacerse al revés, repito, no es recomendable.  
+11. Describe el proceso que sigue un ingeniero para realizar las pruebas de un sistema 
+software  
+Primero se ha de repasar los objetivos del programa. Después diseñar los casos de pruebas y 
+codificarlos, ejecutarlos y analizar los resultados.  
+12. ¿En qué consisten las pruebas de regresión? 
+En volver a probar un componente tras haberlo modificado para descubrir si se ha introducido 
+algún fallo que no fue cubierto anteriormente.
